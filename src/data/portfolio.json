@@ -1,0 +1,327 @@
+{
+  "profile": {
+    "name": "Hasseeb Baig",
+    "email": "baighaseeb513@gmail.com",
+    "phone": "+92 325 282 5794",
+    "location": "Karachi, Pakistan",
+    "timezone": "Operating globally • Standard timezone: EST (UTC-5)",
+    "resumeUrl": "/haseeb_baig_resume.pdf",
+    "githubUrl": "https://github.com/haseeb472",
+    "linkedinUrl": "https://linkedin.com",
+    "availableForWork": true,
+    "avatar": "/hasseeb.png",
+    "heroDescription": "Specializing in designing and engineering high-fidelity web experiences that combine smooth animations, robust codebases, and pixel-perfect layouts. Let's build something award-winning.",
+    "bioTitle": "Crafting premium user interfaces that engage visitors and elevate brands.",
+    "bioParagraphs": [
+      "I am a designer-developer hybrid specializing in creative engineering. My work focuses on building clean, high-performance layouts that translate beautiful designs into functional interactive realities. With a deep passion for motion and micro-interactions, I bridges the gap between raw web engineering and elegant design aesthetics.",
+      "Through the lens of detail-oriented layouts and clean codebases, I construct web experiences that are not only visual highlights but also responsive, fully accessible, and highly optimized for conversions."
+    ],
+    "experienceYears": 4,
+    "projectsFinished": 10,
+    "happyClients": 10,
+    "titles": [
+      "Frontend Developer",
+      "GSAP Animator",
+      "AI Architect",
+      "Full Stack Developer"
+    ],
+    "web3FormsKey": "dd40f1e9-770b-421e-8faf-c4074c0719b1"
+  },
+  "services": [
+    {
+      "title": "Frontend Development",
+      "description": "Engineering robust, scalable single-page web applications with complete semantic integrity and speed optimization.",
+      "icon": "Code2",
+      "color": "from-primary to-accent"
+    },
+    {
+      "title": "Next.js Development",
+      "description": "Leveraging React Server Components, customized Route Handlers, App Routing, SEO efficiency, and edge runtime builds.",
+      "icon": "Layers",
+      "color": "from-text via-secondary to-primary"
+    },
+    {
+      "title": "React Engineering",
+      "description": "Developing clean, reusable custom hooks, reactive state models, and scalable architectures utilizing React 19.",
+      "icon": "Cpu",
+      "color": "from-secondary to-primary"
+    },
+    {
+      "title": "UI Implementation",
+      "description": "Translating sophisticated designer drafts into responsive modular components with strict attention to pixel-perfection.",
+      "icon": "Palette",
+      "color": "from-accent to-secondary"
+    },
+    {
+      "title": "GSAP Animations",
+      "description": "Crafting premium scroll-tied sequences, magnetic click reactions, layout morphing, and fluid timeline choreography.",
+      "icon": "Wind",
+      "color": "from-primary to-secondary"
+    },
+    {
+      "title": "AI Assisted Apps",
+      "description": "Integrating modern LLM prompts, embeddings, vector databases, and real-time generation models into custom codebases.",
+      "icon": "Bot",
+      "color": "from-accent via-primary to-secondary"
+    },
+    {
+      "title": "Website Optimization",
+      "description": "Analyzing loading diagnostics, image compression algorithms, lazy triggers, and asset minifying to hit 95+ Lighthouse scores.",
+      "icon": "Zap",
+      "color": "from-secondary to-accent"
+    },
+    {
+      "title": "Creative Landing Pages",
+      "description": "Designing conversion-oriented layouts featuring engaging micro-animations and unique visuals to capture attention.",
+      "icon": "Sparkles",
+      "color": "from-primary to-accent"
+    }
+  ],
+  "skills": [
+    {
+      "name": "React / Next.js 15",
+      "percentage": 95
+    },
+    {
+      "name": "TypeScript / JavaScript",
+      "percentage": 90
+    },
+    {
+      "name": "GSAP & Canvas Motion",
+      "percentage": 92
+    },
+    {
+      "name": "Tailwind CSS & Styling",
+      "percentage": 95
+    },
+    {
+      "name": "Node.js & GraphQL",
+      "percentage": 82
+    },
+    {
+      "name": "AI Implementations & APIs",
+      "percentage": 88
+    }
+  ],
+  "techStack": {
+    "row1": [
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "TypeScript",
+      "GSAP",
+      "Three.js",
+      "Node.js",
+      "GraphQL"
+    ],
+    "row2": [
+      "Docker",
+      "MongoDB",
+      "Firebase",
+      "Git",
+      "GitHub",
+      "Express",
+      "Python",
+      "Web3"
+    ]
+  },
+  "projects": [
+    {
+      "id": 1785227414832,
+      "title": "Weather Forcast",
+      "description": "Developed a live 7-Day Weather Forecast application using Angular, providing real-time weather updates, location-based forecasts, and a responsive interface for an accurate and seamless user experience.",
+      "category": "AI",
+      "tech": [
+        "APIs",
+        "Angular",
+        "TailwindCss"
+      ],
+      "image": "/uploads/1785227426075_weatherForcast.png",
+      "github": "https://github.com/haseeb472/forcast-weather",
+      "live": "https://forcast-weather-ten.vercel.app/",
+      "featured": false
+    },
+    {
+      "id": 1785227095628,
+      "title": "Scent n Stories",
+      "description": "Developed a premium fragrance website for Scent N Stories using Next.js, Tailwind CSS, and GSAP. Created an immersive user experience with smooth scrolling, attractive sliders, responsive layouts, and elegant animations.",
+      "category": "Web App",
+      "tech": [
+        "TypeScript",
+        "Three js",
+        "GSAP",
+        "Next js",
+        "React",
+        "TailwindCss"
+      ],
+      "image": "/uploads/1785227149002_scentnstories.png",
+      "github": "https://github.com/haseeb472/scent-n-stories",
+      "live": "https://scent-n-stories-eight.vercel.app/",
+      "featured": true
+    },
+    {
+      "id": 1785226935672,
+      "title": "AI Note App",
+      "description": "Developed an AI-powered Note App using Next.js, featuring intelligent note creation, a modern responsive UI, smooth animations, and a seamless user experience for efficient note management.",
+      "category": "AI",
+      "tech": [
+        "Next js",
+        "TailwindCss",
+        "React"
+      ],
+      "image": "/uploads/1785226943216_noteApp.png",
+      "github": "https://github.com/haseeb472/note-app",
+      "live": "https://note-app-beige-five.vercel.app/",
+      "featured": false
+    },
+    {
+      "id": 1785226201555,
+      "title": "Maaz Safdar Perfumes Revamp",
+      "description": "Designed and developed a premium eCommerce website for the Maaz Safdar Perfume Brand using Next.js, Tailwind CSS, GSAP, and Swiper.js. Delivered a fast, responsive shopping experience with smooth scrolling, engaging animations, interactive product sliders, and a modern user interface.",
+      "category": "Web App",
+      "tech": [
+        "GSAP",
+        "Next js",
+        "React",
+        "Tailwind"
+      ],
+      "image": "/uploads/1785226509338_maazSafdar.png",
+      "github": "https://github.com/haseeb472/maaz-safdar-clone",
+      "live": "https://maaz-safdar-perfumes.vercel.app/",
+      "featured": false
+    },
+    {
+      "id": 1,
+      "title": "APEX3D — Immersive 3D Architecture Service Portal",
+      "description": "Built a responsive 3D service portal using React, Three.js, and GSAP, delivering interactive 3D visuals, smooth animations, and a modern user experience for character art, gaming assets, and architectural visualization services.",
+      "category": "Web App",
+      "tech": [
+        "React 18",
+        "Three.js",
+        "Tailwind CSS v3",
+        "Framer Motion",
+        "React Router DOM"
+      ],
+      "image": "/apex3d.png",
+      "github": "https://github.com/haseeb472/next-gen-site12",
+      "live": "https://next-gen-site12.vercel.app/",
+      "featured": false
+    },
+    {
+      "id": 2,
+      "title": "Multi-Step Registration Portal",
+      "description": "Developed a responsive multi-step form application featuring a 4-step workflow with comprehensive form validation, seamless navigation, Firebase database integration, and a fully functional admin portal for efficient data management.",
+      "category": "AI",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "Javascript Es6",
+        "Firebase Db"
+      ],
+      "image": "/multi-step-form.png",
+      "github": "https://github.com/haseeb472/multi-setp-form1",
+      "live": "https://multi-setp-form1.vercel.app/",
+      "featured": false
+    },
+    {
+      "id": 3,
+      "title": "Spline 3D Web Banner",
+      "description": "Developed an interactive 3D web experience using Spline, featuring smooth model rotation, zoom controls, immersive animations, and a responsive, modern interface.",
+      "category": "Interactive",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript ES6",
+        "Spline"
+      ],
+      "image": "/web-banner-3d.png",
+      "github": "https://github.com/haseeb472/interactive-banner",
+      "live": "https://interactive-banner-red.vercel.app/",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "title": "Monthly Expense Tracker",
+      "description": "Built a responsive monthly expense tracker featuring secure login, Cloud Firestore integration, interactive expense charts, and a clean dashboard for efficient financial management.",
+      "category": "AI",
+      "tech": [
+        "Next.js 15",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Recharts",
+        "Shadcn/UI"
+      ],
+      "image": "/monthly-expense-tracker.png",
+      "github": "https://github.com/haseeb472/monthly-expense-tracker",
+      "live": "https://monthly-expense-tracker-liard.vercel.app/",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "APEX3D — Immersive 3D Architecture Service Portal",
+      "description": "Built a responsive 3D service portal using React, Three.js, and GSAP, delivering interactive 3D visuals, smooth animations, and a modern user experience for character art, gaming assets, and architectural visualization services.",
+      "category": "Web App",
+      "tech": [
+        "React 18",
+        "Three.js",
+        "Tailwind CSS v3",
+        "Framer Motion",
+        " React Router DOM"
+      ],
+      "image": "/apex3d.png",
+      "github": "https://github.com/haseeb472/next-gen-site12",
+      "live": "https://next-gen-site12.vercel.app/",
+      "featured": false
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Haris Baig",
+      "position": "Senior 3D Artist & CEO",
+      "company": "C4 Creations",
+      "content": "You're consistently pushing yourself to learn and create something new. Keep going, bro—your future looks bright!",
+      "rating": 5,
+      "image": "/haris-baig.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Michael Keutel",
+      "position": "Freelance Senior Frontend Engineer",
+      "company": "Software Development Agency",
+      "content": "Very cool and inspiring! Haseeb consistently creates impressive projects and brings fresh ideas to every build. Looking forward to seeing even more of his work.",
+      "rating": 5,
+      "image": "/micheal.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Rabiya Karim",
+      "position": "Managing Director & CEO",
+      "company": "HsB Solutions",
+      "content": "A rare breed of engineer who understands both design layouts and raw compiler optimizations. They initialized our Next.js 15 app router flawlessly and guided us to hit perfect 100 Lighthouse metrics on launch.",
+      "rating": 5,
+      "image": "/rabiya.png"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "2022 - Present",
+      "role": "Frontend Engineer",
+      "company": "Technyx Systems",
+      "description": "Frontend Developer with experience building responsive landing pages and modern web applications using Next.js and Vite. Skilled in creating smooth, interactive animations with GSAP while leveraging AI-assisted development tools to enhance productivity, streamline workflows, and deliver high-quality user experiences."
+    },
+    {
+      "year": "2021 - 2022",
+      "role": "Email Template Developer",
+      "company": "Technyx Systems",
+      "description": "Experienced in developing responsive, cross-browser compatible HTML email templates for client marketing campaigns, ensuring consistent rendering across major email platforms and devices."
+    },
+    {
+      "year": "2018 - 2021",
+      "role": "Freelance Web Developer",
+      "company": "Upwork & Fiverr",
+      "description": "Worked with clients on Upwork and Fiverr to deliver responsive, modern, and user-focused websites using normal HTML and CSS3, ensuring clean code, timely delivery, and high client satisfaction."
+    }
+  ]
+}

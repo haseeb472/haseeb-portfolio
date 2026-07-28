@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Rounded dark background matching the emerald theme -->
+  <rect width="32" height="32" rx="8" fill="#061114" />
+  
+  <!-- Glowing emerald green code brackets </> -->
+  <text
+    x="50%"
+    y="55%"
+    dominant-baseline="middle"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-size="14"
+    font-weight="900"
+    fill="#00c58d"
+  >&lt;/&gt;</text>
+</svg>

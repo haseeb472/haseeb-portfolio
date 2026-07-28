@@ -1,0 +1,52 @@
+import { NextRequest } from "next/server";
+import { cookies } from "next/headers";
+import fs from "fs/promises";
+import path from "path";
+
+// Helper to verify session cookie
+async function isAuthenticated() {
+  const cookieStore = await cookies();
+  const session = cookieStore.get("portfolio_admin_session");
+  return session && session.value === "authenticated";
+}
+
+export async function POST(req: NextRequest) {
+  if (!(await isAuthenticated())) {
+    return Response.json({ error: "Unauthorized" }, { status: 401 });
+  }
+
+  try {
+    const formData = await req.formData();
+    const file = formData.get("file") as File | null;
+
+    if (!file) {
+      return Response.json({ error: "No file uploaded" }, { status: 400 });
+    }
+
+    // Convert file to buffer
+    const bytes = await file.arrayBuffer();
+    const buffer = Buffer.from(bytes);
+
+    // Setup upload directory inside public/
+    const uploadDir = path.join(process.cwd(), "public", "uploads");
+    await fs.mkdir(uploadDir, { recursive: true });
+
+    // Generate unique name for the file
+    const timestamp = Date.now();
+    const sanitizedName = file.name.replace(/[^a-zA-Z0-9.-]/g, "_");
+    const filename = `${timestamp}_${sanitizedName}`;
+    const filePath = path.join(uploadDir, filename);
+
+    // Save file
+    await fs.writeFile(filePath, buffer);
+
+    return Response.json({ 
+      success: true, 
+      url: `/uploads/${filename}` 
+    });
+  } catch (error: any) {
+    return Response.json({ 
+      error: error.message || "Failed to upload file" 
+    }, { status: 500 });
+  }
+}
