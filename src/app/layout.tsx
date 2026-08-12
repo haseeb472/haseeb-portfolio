@@ -49,6 +49,7 @@ export default function RootLayout({
       lang="en"
       className={`${spaceGrotesk.variable} ${plusJakartaSans.variable} ${sora.variable} h-full scroll-smooth dark`}
       style={{ colorScheme: "dark" }}
+      suppressHydrationWarning
     >
       <body className="font-sans antialiased bg-background text-text min-h-full selection:bg-primary/20">
         <Providers>

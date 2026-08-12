@@ -2,6 +2,7 @@ import { NextRequest } from "next/server";
 import { cookies } from "next/headers";
 import fs from "fs/promises";
 import path from "path";
+import { put } from "@vercel/blob";
 
 // Helper to verify session cookie
 async function isAuthenticated() {
@@ -23,7 +24,21 @@ export async function POST(req: NextRequest) {
       return Response.json({ error: "No file uploaded" }, { status: 400 });
     }
 
-    // Convert file to buffer
+    // Generate unique name for the file
+    const timestamp = Date.now();
+    const sanitizedName = file.name.replace(/[^a-zA-Z0-9.-]/g, "_");
+    const filename = `${timestamp}_${sanitizedName}`;
+
+    // Upload to Vercel Blob if configured
+    if (process.env.BLOB_READ_WRITE_TOKEN) {
+      const blob = await put(filename, file, { access: "public" });
+      return Response.json({ 
+        success: true, 
+        url: blob.url 
+      });
+    }
+
+    // Local fallback
     const bytes = await file.arrayBuffer();
     const buffer = Buffer.from(bytes);
 
@@ -31,10 +46,6 @@ export async function POST(req: NextRequest) {
     const uploadDir = path.join(process.cwd(), "public", "uploads");
     await fs.mkdir(uploadDir, { recursive: true });
 
-    // Generate unique name for the file
-    const timestamp = Date.now();
-    const sanitizedName = file.name.replace(/[^a-zA-Z0-9.-]/g, "_");
-    const filename = `${timestamp}_${sanitizedName}`;
     const filePath = path.join(uploadDir, filename);
 
     // Save file
