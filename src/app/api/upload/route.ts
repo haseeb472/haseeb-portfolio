@@ -29,20 +29,22 @@ export async function POST(req: NextRequest) {
     const sanitizedName = file.name.replace(/[^a-zA-Z0-9.-]/g, "_");
     const filename = `${timestamp}_${sanitizedName}`;
 
-    // Upload to Vercel Blob if configured
-    if (process.env.BLOB_READ_WRITE_TOKEN) {
-      const blob = await put(filename, file, { access: "public" });
-      return Response.json({ 
-        success: true, 
-        url: blob.url 
-      });
-    }
-
-    // If running on Vercel but Blob is not connected, prevent local write and return helpful error
-    if (process.env.VERCEL === "1") {
-      return Response.json({
-        error: "Vercel Blob storage is not connected! Please go to your Vercel Dashboard -> Storage -> Blob, create/connect a Blob store, and then redeploy your site."
-      }, { status: 500 });
+    // Upload to Vercel Blob (uses BLOB_READ_WRITE_TOKEN or OIDC when on Vercel)
+    if (process.env.BLOB_READ_WRITE_TOKEN || process.env.VERCEL === "1") {
+      try {
+        const blob = await put(filename, file, { access: "public" });
+        return Response.json({ 
+          success: true, 
+          url: blob.url 
+        });
+      } catch (err: any) {
+        // If we are on Vercel, throw so the outer catch returns the error
+        if (process.env.VERCEL === "1") {
+          throw new Error(`Vercel Blob Upload Failed: ${err.message}`);
+        }
+        // Locally, we log a warning and let it fall back to saving on disk
+        console.warn("Vercel Blob put failed in local dev, falling back to disk:", err.message);
+      }
     }
 
     // Local fallback
