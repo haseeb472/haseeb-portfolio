@@ -38,6 +38,13 @@ export async function POST(req: NextRequest) {
       });
     }
 
+    // If running on Vercel but Blob is not connected, prevent local write and return helpful error
+    if (process.env.VERCEL === "1") {
+      return Response.json({
+        error: "Vercel Blob storage is not connected! Please go to your Vercel Dashboard -> Storage -> Blob, create/connect a Blob store, and then redeploy your site."
+      }, { status: 500 });
+    }
+
     // Local fallback
     const bytes = await file.arrayBuffer();
     const buffer = Buffer.from(bytes);

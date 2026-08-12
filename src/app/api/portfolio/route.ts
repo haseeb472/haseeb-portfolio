@@ -57,7 +57,14 @@ export async function POST(req: NextRequest) {
       return Response.json({ success: true });
     }
 
-    // Write file back to disk format nicely
+    // If running on Vercel but KV is not connected, prevent fs.writeFile and return helpful error
+    if (process.env.VERCEL === "1") {
+      return Response.json({
+        error: "Vercel KV is not connected! Please go to your Vercel Dashboard -> Storage -> KV, create/connect a KV database, and then redeploy your site."
+      }, { status: 500 });
+    }
+
+    // Write file back to disk format nicely (Local Development)
     await fs.writeFile(dataFilePath, JSON.stringify(body, null, 2), "utf-8");
     return Response.json({ success: true });
   } catch (error: any) {
